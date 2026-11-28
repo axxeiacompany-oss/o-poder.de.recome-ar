@@ -1,0 +1,6 @@
+{
+  "name": "MORTIZZZ — O Poder de Recomeçar",
+  "description": "Página oficial do livro O Poder de Recomeçar: disciplina, hábitos, meditação e um plano prático de 21 dias por MORTIZZZ Editorial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
